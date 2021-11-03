@@ -1,4 +1,4 @@
-Welcome to the ewashFW5340 wiki! Installing Class Environment!
+Installing FW5340 Class Environment
 
 Fist install miniconda
     
