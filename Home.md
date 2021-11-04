@@ -1,6 +1,6 @@
 Installing FW5340 Class Environment
 
-Fist install miniconda
+First install miniconda
     
     cd ~ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh bash Miniconda3-latest-Linux-x86_64.sh
 Run:
@@ -30,9 +30,14 @@ Install Remaining Packages
 
 Run:
 
-    conda install -c bioconda flexbar bwa-mem2 
+    conda install --name FW5340 -c bioconda flexbar bwa-mem2 
 
-    conda install -c agbiome bbtools 
+    conda install --name FW5340 -c agbiome bbtools 
+
+Run:
+     
+    conda activate FW5340
+
 
 Remember to run conda activate FW5340 each time you log in.
 
