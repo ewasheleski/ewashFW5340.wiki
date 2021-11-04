@@ -20,11 +20,7 @@ Run:
     
     conda create -n FW5340 -c bioconda -c conda-forge gdown fastqc freebayes java-jdk samtools bcftools --yes
 
-Activate Enviroment:
 
-Run:
-     
-    conda activate FW5340
 
 Install Remaining Packages
 
@@ -33,6 +29,13 @@ Run:
     conda install --name FW5340 -c bioconda flexbar bwa-mem2 
 
     conda install --name FW5340 -c agbiome bbtools 
+
+
+Activate Enviroment:
+
+Run:
+     
+    conda activate FW5340
 
 
 
