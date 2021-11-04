@@ -34,9 +34,7 @@ Run:
 
     conda install --name FW5340 -c agbiome bbtools 
 
-Run:
-     
-    conda activate FW5340
+
 
 
 Remember to run conda activate FW5340 each time you log in.
