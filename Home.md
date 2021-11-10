@@ -26,7 +26,7 @@ Install Remaining Packages (you may need to type y to confirm)
 
 Run:
 
-    conda install --name FW5340 -c bioconda flexbar bwa-mem2 
+    conda install --name FW5340 -c bioconda flexbar bwa 
 
     conda install --name FW5340 -c agbiome bbtools 
 
